@@ -9845,6 +9845,24 @@ window.APP_DATA = {
       "cover_alt": "Que hàn điện Việt Đức (QHD) tạm ứng cổ tức năm 2026, 2.000 đồng mỗi cổ phiếu",
       "seo_title": "Que hàn điện Việt Đức (QHD) tạm ứng cổ tức năm 2026, 2.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-11-28T02:44:08Z"
+    },
+    {
+      "id": 24,
+      "slug": "gia-vang-ngay-30-11-sjc-dung-o-136-trieu-dong-luong",
+      "date": "2026-11-30 09:10",
+      "tags": [
+        "thi-truong",
+        "vi-mo",
+        "quoc-te"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Giá vàng ngày 30/11: SJC đứng ở 136 triệu đồng/lượng",
+      "excerpt": "Giá vàng trong nước: đi ngang, chênh lệch mua – bán vẫn rộng",
+      "cover": "images/news/gia-vang-ngay-30-11-sjc-dung-o-136-trieu-dong-luong/cover.jpg",
+      "cover_alt": "Giá vàng ngày 30/11: SJC đứng ở 136 triệu đồng/lượng",
+      "seo_title": "Giá vàng ngày 30/11: SJC đứng ở 136 triệu đồng/lượng | Đầu tư cùng Vũ",
+      "updated_at": "2026-11-30T02:14:43Z"
     }
   ],
   "brokers": [
