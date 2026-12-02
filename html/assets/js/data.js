@@ -9863,6 +9863,22 @@ window.APP_DATA = {
       "cover_alt": "Giá vàng ngày 30/11: SJC đứng ở 136 triệu đồng/lượng",
       "seo_title": "Giá vàng ngày 30/11: SJC đứng ở 136 triệu đồng/lượng | Đầu tư cùng Vũ",
       "updated_at": "2026-11-30T02:14:43Z"
+    },
+    {
+      "id": 25,
+      "slug": "chung-khoan-hom-nay-19-11-2026",
+      "date": "2026-12-02 14:43",
+      "tags": [
+        "nhan-dinh"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "chứng khoán hôm nay | 19/11/2026",
+      "excerpt": "Nhận định thị trường chứng khoán ngày 09/11/2026",
+      "cover": "images/news/chung-khoan-hom-nay-19-11-2026/cover.jpg",
+      "cover_alt": "chứng khoán hôm nay | 19/11/2026",
+      "seo_title": "chứng khoán hôm nay | 19/11/2026 | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-02T07:46:40Z"
     }
   ],
   "brokers": [
