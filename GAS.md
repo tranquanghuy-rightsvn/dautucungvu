@@ -786,6 +786,8 @@ trong account. (Tra 20/10/2026 — kiểm lại trang giá Cloudflare trước k
 
 | 25/10 | Trang Liên hệ: bài viết dưới thẻ liên hệ sửa được trong CMS > Cài đặt > Liên hệ > nút "✎ Bài viết trang Liên hệ" (cùng trình soạn với bài hướng dẫn công ty CK, ảnh ở `images/guides/lien-he/`). Lưu ở `settings.contactPage`; `scripts/build.py` ghi thẳng vào `html/lien-he/index.html` giữa 2 dấu `CONTACT_BODY` (bot đọc được), trống thì dùng bài mẫu `CONTACT_DEFAULT`; không đưa vào data.js. CMS @14 | Yêu cầu chủ dự án |
 
+| 02/12 | CMS soạn bài (bài viết, hướng dẫn công ty CK, Liên hệ): nút "Chèn video YouTube" nhận link hoặc mã iframe; dán link vào dòng trống cũng thành video. Lưu `<figure class="yt-embed" data-yt="MÃ"><iframe youtube-nocookie>`; khung soạn chỉ hiện ảnh đại diện (trang quản trị `no-referrer` nên trình phát YouTube báo lỗi). CMS @15 | Yêu cầu chủ dự án |
+
 ## XIV. Quy ước làm việc với chủ dự án
 - Tiếng Việt, ngắn gọn; nói rõ đã kiểm chứng gì / chưa kiểm chứng gì.
 - Làm xong 1 việc: commit (message tiếng Việt, kết thúc bằng dòng

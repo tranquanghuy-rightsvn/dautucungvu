@@ -2480,6 +2480,16 @@
   height: auto;
   border-radius: var(--r-lg);
 }
+/* Video YouTube chèn từ CMS: tự co theo bề rộng bài, giữ tỉ lệ 16:9 */
+.article-body iframe[src*="youtube"] {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: var(--r-lg);
+  background: var(--navy-900);
+}
 .article-body figcaption {
   margin-top: 8px;
   font-size: var(--fs-sm);
