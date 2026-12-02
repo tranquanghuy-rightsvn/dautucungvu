@@ -193,12 +193,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dautucungvu.com/bai-viet/chung-khoan-hom-nay/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dautucungvu.com/khoa-hoc/nhap-mon-chung-khoan/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -398,12 +392,6 @@
   </url>
   <url>
     <loc>https://dautucungvu.com/tin-tuc/cfm/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dautucungvu.com/tin-tuc/aaa/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
