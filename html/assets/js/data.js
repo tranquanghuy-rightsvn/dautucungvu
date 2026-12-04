@@ -9934,7 +9934,7 @@ window.APP_DATA = {
       "cover": "images/news/thuy-dien-song-ba-ha-sbh-tam-ung-co-tuc-nam-2026-1-000-dong-moi-co-phieu/cover.jpg",
       "cover_alt": "Thủy điện Sông Ba Hạ (SBH) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu",
       "seo_title": "Thủy điện Sông Ba Hạ (SBH) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
-      "updated_at": "2026-12-04T22:51:38Z"
+      "updated_at": "2026-12-04T22:56:11Z"
     },
     {
       "id": 29,
