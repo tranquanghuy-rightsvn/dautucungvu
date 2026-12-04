@@ -9898,6 +9898,25 @@ window.APP_DATA = {
       "cover_alt": "Tái bảo hiểm Quốc gia Việt Nam (VNR) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu",
       "seo_title": "Tái bảo hiểm Quốc gia Việt Nam (VNR) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-04T22:39:12Z"
+    },
+    {
+      "id": 27,
+      "slug": "du-lich-dong-nai-dnt-tam-ung-co-tuc-nam-2026-600-dong-moi-co-phieu",
+      "date": "2026-12-05 05:41",
+      "tags": [
+        "DNT",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Du lịch Đồng Nai (DNT) tạm ứng cổ tức năm 2026, 600 đồng mỗi cổ phiếu",
+      "excerpt": "CTCP Du lịch Đồng Nai (UPCoM: DNT) tạm ứng cổ tức năm 2026 bằng tiền, tỷ lệ 6%,",
+      "cover": "images/news/du-lich-dong-nai-dnt-tam-ung-co-tuc-nam-2026-600-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Du lịch Đồng Nai (DNT) tạm ứng cổ tức năm 2026, 600 đồng mỗi cổ phiếu",
+      "seo_title": "Du lịch Đồng Nai (DNT) tạm ứng cổ tức năm 2026, 600 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-04T22:47:18Z"
     }
   ],
   "brokers": [
