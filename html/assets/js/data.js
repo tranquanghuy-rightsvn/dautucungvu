@@ -9879,6 +9879,25 @@ window.APP_DATA = {
       "cover_alt": "chứng khoán hôm nay | 19/11/2026",
       "seo_title": "chứng khoán hôm nay | 19/11/2026 | Đầu tư cùng Vũ",
       "updated_at": "2026-12-02T07:46:40Z"
+    },
+    {
+      "id": 26,
+      "slug": "tai-bao-hiem-quoc-gia-viet-nam-vnr-tam-ung-co-tuc-nam-2026-1-000-dong-moi-co-phieu",
+      "date": "2026-12-05 05:35",
+      "tags": [
+        "VNR",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Tái bảo hiểm Quốc gia Việt Nam (VNR) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu",
+      "excerpt": "Tổng CTCP Tái bảo hiểm Quốc gia Việt Nam (HNX: VNR) tạm ứng cổ tức năm 2026 bằng tiền, tỷ lệ 10%",
+      "cover": "images/news/tai-bao-hiem-quoc-gia-viet-nam-vnr-tam-ung-co-tuc-nam-2026-1-000-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Tái bảo hiểm Quốc gia Việt Nam (VNR) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu",
+      "seo_title": "Tái bảo hiểm Quốc gia Việt Nam (VNR) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-04T22:39:12Z"
     }
   ],
   "brokers": [
