@@ -9935,6 +9935,25 @@ window.APP_DATA = {
       "cover_alt": "Thủy điện Sông Ba Hạ (SBH) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu",
       "seo_title": "Thủy điện Sông Ba Hạ (SBH) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-04T22:51:38Z"
+    },
+    {
+      "id": 29,
+      "slug": "xay-dung-ha-noi-han-chia-co-tuc-nam-2025-300-dong-moi-co-phieu",
+      "date": "2026-12-05 05:51",
+      "tags": [
+        "HAN",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Xây dựng Hà Nội (HAN) chia cổ tức năm 2025, 300 đồng mỗi cổ phiếu",
+      "excerpt": "Tổng Công ty Xây dựng Hà Nội – CTCP (UPCoM: HAN) chia cổ tức năm tài chính 2025 bằng tiền, tỷ lệ 3%",
+      "cover": "images/news/xay-dung-ha-noi-han-chia-co-tuc-nam-2025-300-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Xây dựng Hà Nội (HAN) chia cổ tức năm 2025, 300 đồng mỗi cổ phiếu",
+      "seo_title": "Xây dựng Hà Nội (HAN) chia cổ tức năm 2025, 300 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-04T22:55:52Z"
     }
   ],
   "brokers": [
