@@ -9917,6 +9917,24 @@ window.APP_DATA = {
       "cover_alt": "Du lịch Đồng Nai (DNT) tạm ứng cổ tức năm 2026, 600 đồng mỗi cổ phiếu",
       "seo_title": "Du lịch Đồng Nai (DNT) tạm ứng cổ tức năm 2026, 600 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-04T22:47:18Z"
+    },
+    {
+      "id": 28,
+      "slug": "thuy-dien-song-ba-ha-sbh-tam-ung-co-tuc-nam-2026-1-000-dong-moi-co-phieu",
+      "date": "2026-12-05 05:47",
+      "tags": [
+        "SBH",
+        "thi-truong",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Thủy điện Sông Ba Hạ (SBH) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu",
+      "excerpt": "CTCP Thủy điện Sông Ba Hạ (UPCoM: SBH) chi trả tạm ứng cổ tức năm 2026 bằng tiền, tỷ lệ 10%",
+      "cover": "images/news/thuy-dien-song-ba-ha-sbh-tam-ung-co-tuc-nam-2026-1-000-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Thủy điện Sông Ba Hạ (SBH) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu",
+      "seo_title": "Thủy điện Sông Ba Hạ (SBH) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-04T22:51:38Z"
     }
   ],
   "brokers": [
