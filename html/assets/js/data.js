@@ -9973,6 +9973,25 @@ window.APP_DATA = {
       "cover_alt": "Dược Hậu Giang (DHG) tạm ứng cổ tức đợt 1/2026, 6.000 đồng mỗi cổ phiếu",
       "seo_title": "Dược Hậu Giang (DHG) tạm ứng cổ tức đợt 1/2026, 6.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-10T05:19:03Z"
+    },
+    {
+      "id": 31,
+      "slug": "thuy-dien-nuoc-trong-nth-tam-ung-co-tuc-lan-3-nam-2026-1-000-dong-moi-co-phieu",
+      "date": "2026-12-10 12:19",
+      "tags": [
+        "NTH",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Thủy điện Nước Trong (NTH) tạm ứng cổ tức lần 3 năm 2026, 1.000 đồng mỗi cổ phiếu",
+      "excerpt": "CTCP Thủy điện Nước Trong (mã NTH) tạm ứng cổ tức lần 3 năm 2026 bằng tiền, tỷ lệ 10%",
+      "cover": "images/news/thuy-dien-nuoc-trong-nth-tam-ung-co-tuc-lan-3-nam-2026-1-000-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Thủy điện Nước Trong (NTH) tạm ứng cổ tức lần 3 năm 2026, 1.000 đồng mỗi cổ phiếu",
+      "seo_title": "Thủy điện Nước Trong (NTH) tạm ứng cổ tức lần 3 năm 2026, 1.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-10T05:59:31Z"
     }
   ],
   "brokers": [
