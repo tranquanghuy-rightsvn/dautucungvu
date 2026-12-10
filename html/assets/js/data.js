@@ -9972,7 +9972,7 @@ window.APP_DATA = {
       "cover": "images/news/duoc-hau-giang-dhg-tam-ung-co-tuc-dot-1-2026-6-000-dong-moi-co-phieu/cover.jpg",
       "cover_alt": "Dược Hậu Giang (DHG) tạm ứng cổ tức đợt 1/2026, 6.000 đồng mỗi cổ phiếu",
       "seo_title": "Dược Hậu Giang (DHG) tạm ứng cổ tức đợt 1/2026, 6.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
-      "updated_at": "2026-12-10T05:19:03Z"
+      "updated_at": "2026-12-10T06:01:01Z"
     },
     {
       "id": 31,
