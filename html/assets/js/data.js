@@ -9954,6 +9954,25 @@ window.APP_DATA = {
       "cover_alt": "Xây dựng Hà Nội (HAN) chia cổ tức năm 2025, 300 đồng mỗi cổ phiếu",
       "seo_title": "Xây dựng Hà Nội (HAN) chia cổ tức năm 2025, 300 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-04T22:55:52Z"
+    },
+    {
+      "id": 30,
+      "slug": "duoc-hau-giang-dhg-tam-ung-co-tuc-dot-1-2026-6-000-dong-moi-co-phieu",
+      "date": "2026-12-10 12:16",
+      "tags": [
+        "DHG",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Dược Hậu Giang (DHG) tạm ứng cổ tức đợt 1/2026, 6.000 đồng mỗi cổ phiếu",
+      "excerpt": "CTCP Dược Hậu Giang (HOSE: DHG) tạm ứng cổ tức đợt 1 năm 2026 bằng tiền, tỷ lệ 60%",
+      "cover": "images/news/duoc-hau-giang-dhg-tam-ung-co-tuc-dot-1-2026-6-000-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Dược Hậu Giang (DHG) tạm ứng cổ tức đợt 1/2026, 6.000 đồng mỗi cổ phiếu",
+      "seo_title": "Dược Hậu Giang (DHG) tạm ứng cổ tức đợt 1/2026, 6.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-10T05:19:03Z"
     }
   ],
   "brokers": [
