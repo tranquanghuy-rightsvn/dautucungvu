@@ -10029,6 +10029,24 @@ window.APP_DATA = {
       "cover_alt": "Sơn Á Đông (ADP) chi trả cổ tức đợt 3/2026, 800 đồng mỗi cổ phiếu",
       "seo_title": "Sơn Á Đông (ADP) chi trả cổ tức đợt 3/2026, 800 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-17T02:18:53Z"
+    },
+    {
+      "id": 34,
+      "slug": "than-mien-bac-tmb-chia-co-tuc-tien-mat-hon-241-va-thuong-co-phieu-ty-le-100-183",
+      "date": "2026-12-17 09:19",
+      "tags": [
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Than Miền Bắc (TMB) chia cổ tức tiền mặt hơn 241% và thưởng cổ phiếu tỷ lệ 100:183",
+      "excerpt": "CTCP Kinh doanh Than Miền Bắc – Vinacomin (HNX: TMB) chốt quyền vào ngày đăng ký cuối cùng 23/12/2026 để nhận hai quyền",
+      "cover": "images/news/than-mien-bac-tmb-chia-co-tuc-tien-mat-hon-241-va-thuong-co-phieu-ty-le-100-183/cover.jpg",
+      "cover_alt": "Than Miền Bắc (TMB) chia cổ tức tiền mặt hơn 241% và thưởng cổ phiếu tỷ lệ 100:183",
+      "seo_title": "Than Miền Bắc (TMB) chia cổ tức tiền mặt hơn 241% và thưởng cổ phiếu tỷ lệ 100:183 | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-17T02:22:42Z"
     }
   ],
   "brokers": [
