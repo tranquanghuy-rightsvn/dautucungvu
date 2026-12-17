@@ -10064,6 +10064,24 @@ window.APP_DATA = {
       "cover_alt": "Tập đoàn Dệt may Việt Nam (VGT) tạm ứng cổ tức năm 2026, 500 đồng mỗi cổ phiếu",
       "seo_title": "Tập đoàn Dệt may Việt Nam (VGT) tạm ứng cổ tức năm 2026, 500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-17T02:34:53Z"
+    },
+    {
+      "id": 36,
+      "slug": "phat-trien-do-thi-va-khu-cong-nghiep-cao-su-viet-nam-vrg-thuong-co-phieu-ty-le-100-23-4907",
+      "date": "2026-12-17 09:36",
+      "tags": [
+        "VRG",
+        "thi-truong",
+        "doanh-nghiep"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Phát triển Đô thị và Khu công nghiệp Cao su Việt Nam (VRG) thưởng cổ phiếu tỷ lệ 100:23,4907",
+      "excerpt": "CTCP Phát triển Đô thị và Khu công nghiệp Cao su Việt Nam (UPCoM: VRG) phát hành cổ phiếu để tăng vốn điều lệ từ nguồn vốn chủ sở hữu",
+      "cover": "images/news/phat-trien-do-thi-va-khu-cong-nghiep-cao-su-viet-nam-vrg-thuong-co-phieu-ty-le-100-23-4907/cover.jpg",
+      "cover_alt": "Phát triển Đô thị và Khu công nghiệp Cao su Việt Nam (VRG) thưởng cổ phiếu tỷ lệ 100:23,4907",
+      "seo_title": "Phát triển Đô thị và Khu công nghiệp Cao su Việt Nam (VRG) thưởng cổ phiếu tỷ lệ 100:23,4907 | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-17T02:53:20Z"
     }
   ],
   "brokers": [

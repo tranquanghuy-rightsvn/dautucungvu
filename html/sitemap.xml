@@ -259,6 +259,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dautucungvu.com/bai-viet/phat-trien-do-thi-va-khu-cong-nghiep-cao-su-viet-nam-vrg-thuong-co-phieu-ty-le-100-23-4907/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dautucungvu.com/khoa-hoc/nhap-mon-chung-khoan/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -410,6 +416,12 @@
   </url>
   <url>
     <loc>https://dautucungvu.com/tin-tuc/abi/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dautucungvu.com/tin-tuc/vrg/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
