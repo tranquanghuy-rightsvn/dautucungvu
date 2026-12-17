@@ -10047,6 +10047,23 @@ window.APP_DATA = {
       "cover_alt": "Than Miền Bắc (TMB) chia cổ tức tiền mặt hơn 241% và thưởng cổ phiếu tỷ lệ 100:183",
       "seo_title": "Than Miền Bắc (TMB) chia cổ tức tiền mặt hơn 241% và thưởng cổ phiếu tỷ lệ 100:183 | Đầu tư cùng Vũ",
       "updated_at": "2026-12-17T02:22:42Z"
+    },
+    {
+      "id": 35,
+      "slug": "tap-doan-det-may-viet-nam-vgt-tam-ung-co-tuc-nam-2026-500-dong-moi-co-phieu",
+      "date": "2026-12-17 09:34",
+      "tags": [
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Tập đoàn Dệt may Việt Nam (VGT) tạm ứng cổ tức năm 2026, 500 đồng mỗi cổ phiếu",
+      "excerpt": "Tập đoàn Dệt may Việt Nam (UPCoM: VGT) tạm ứng cổ tức năm 2026 bằng tiền, tỷ lệ 5%",
+      "cover": "images/news/tap-doan-det-may-viet-nam-vgt-tam-ung-co-tuc-nam-2026-500-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Tập đoàn Dệt may Việt Nam (VGT) tạm ứng cổ tức năm 2026, 500 đồng mỗi cổ phiếu",
+      "seo_title": "Tập đoàn Dệt may Việt Nam (VGT) tạm ứng cổ tức năm 2026, 500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-17T02:34:53Z"
     }
   ],
   "brokers": [
