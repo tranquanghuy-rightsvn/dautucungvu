@@ -10011,6 +10011,24 @@ window.APP_DATA = {
       "cover_alt": "Điện Cơ (EME) chi trả cổ tức năm 2025, 700 đồng mỗi cổ phiếu",
       "seo_title": "Điện Cơ (EME) chi trả cổ tức năm 2025, 700 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-17T02:15:29Z"
+    },
+    {
+      "id": 33,
+      "slug": "son-a-dong-adp-chi-tra-co-tuc-dot-3-2026-800-dong-moi-co-phieu",
+      "date": "2026-12-17 09:15",
+      "tags": [
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Sơn Á Đông (ADP) chi trả cổ tức đợt 3/2026, 800 đồng mỗi cổ phiếu",
+      "excerpt": "TCP Sơn Á Đông (HOSE: ADP) chi trả cổ tức đợt 3 năm tài chính 2026 bằng tiền, tỷ lệ 8%",
+      "cover": "images/news/son-a-dong-adp-chi-tra-co-tuc-dot-3-2026-800-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Sơn Á Đông (ADP) chi trả cổ tức đợt 3/2026, 800 đồng mỗi cổ phiếu",
+      "seo_title": "Sơn Á Đông (ADP) chi trả cổ tức đợt 3/2026, 800 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-17T02:18:53Z"
     }
   ],
   "brokers": [
