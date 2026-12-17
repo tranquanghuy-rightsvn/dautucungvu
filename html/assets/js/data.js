@@ -9992,6 +9992,25 @@ window.APP_DATA = {
       "cover_alt": "Thủy điện Nước Trong (NTH) tạm ứng cổ tức lần 3 năm 2026, 1.000 đồng mỗi cổ phiếu",
       "seo_title": "Thủy điện Nước Trong (NTH) tạm ứng cổ tức lần 3 năm 2026, 1.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-10T05:59:31Z"
+    },
+    {
+      "id": 32,
+      "slug": "dien-co-eme-chi-tra-co-tuc-nam-2025-700-dong-moi-co-phieu",
+      "date": "2026-12-17 09:13",
+      "tags": [
+        "EME",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Điện Cơ (EME) chi trả cổ tức năm 2025, 700 đồng mỗi cổ phiếu",
+      "excerpt": "Điện Cơ (EME) chi trả cổ tức năm 2025, 700 đồng mỗi cổ phiếu",
+      "cover": "images/news/dien-co-eme-chi-tra-co-tuc-nam-2025-700-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Điện Cơ (EME) chi trả cổ tức năm 2025, 700 đồng mỗi cổ phiếu",
+      "seo_title": "Điện Cơ (EME) chi trả cổ tức năm 2025, 700 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-17T02:15:29Z"
     }
   ],
   "brokers": [
