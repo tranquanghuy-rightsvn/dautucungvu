@@ -10139,6 +10139,25 @@ window.APP_DATA = {
       "cover_alt": "Tổng công ty Khoáng sản TKV (KSV) chi trả cổ tức tiền mặt 1.713,43 đồng mỗi cổ phiếu",
       "seo_title": "Tổng công ty Khoáng sản TKV (KSV) chi trả cổ tức tiền mặt 1.713,43 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-24T02:33:12Z"
+    },
+    {
+      "id": 40,
+      "slug": "becamex-bcm-chia-co-tuc-nam-2025-bang-co-phieu-ty-le-100-14",
+      "date": "2026-12-24 09:34",
+      "tags": [
+        "BCM",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Becamex (BCM) chia cổ tức năm 2025 bằng cổ phiếu, tỷ lệ 100:14",
+      "excerpt": "Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex – CTCP (HOSE: BCM) trả cổ tức năm 2025 bằng cổ phiếu, tỷ lệ 100:14",
+      "cover": "images/news/becamex-bcm-chia-co-tuc-nam-2025-bang-co-phieu-ty-le-100-14/cover.jpg",
+      "cover_alt": "Becamex (BCM) chia cổ tức năm 2025 bằng cổ phiếu, tỷ lệ 100:14",
+      "seo_title": "Becamex (BCM) chia cổ tức năm 2025 bằng cổ phiếu, tỷ lệ 100:14 | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-24T02:37:07Z"
     }
   ],
   "brokers": [
