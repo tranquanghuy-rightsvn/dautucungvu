@@ -10118,6 +10118,25 @@ window.APP_DATA = {
       "cover_alt": "GEE tạm ứng cổ tức năm 2026 (đợt 3), 500 đồng mỗi cổ phiếu",
       "seo_title": "GEE tạm ứng cổ tức năm 2026 (đợt 3), 500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-24T02:28:54Z"
+    },
+    {
+      "id": 39,
+      "slug": "tong-cong-ty-khoang-san-tkv-ksv-chi-tra-co-tuc-tien-mat-1-713-43-dong-moi-co-phieu",
+      "date": "2026-12-24 09:29",
+      "tags": [
+        "KSV",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Tổng công ty Khoáng sản TKV (KSV) chi trả cổ tức tiền mặt 1.713,43 đồng mỗi cổ phiếu",
+      "excerpt": "Tổng Công ty Khoáng sản TKV – CTCP (HNX: KSV) chi trả cổ tức bằng tiền",
+      "cover": "images/news/tong-cong-ty-khoang-san-tkv-ksv-chi-tra-co-tuc-tien-mat-1-713-43-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Tổng công ty Khoáng sản TKV (KSV) chi trả cổ tức tiền mặt 1.713,43 đồng mỗi cổ phiếu",
+      "seo_title": "Tổng công ty Khoáng sản TKV (KSV) chi trả cổ tức tiền mặt 1.713,43 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-24T02:33:12Z"
     }
   ],
   "brokers": [
