@@ -307,6 +307,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dautucungvu.com/bai-viet/vat-lieu-xay-dung-so-1-fic-tam-ung-co-tuc-nam-2026-300-dong-moi-co-phieu/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dautucungvu.com/khoa-hoc/nhap-mon-chung-khoan/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -530,6 +536,12 @@
   </url>
   <url>
     <loc>https://dautucungvu.com/tin-tuc/vlb/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dautucungvu.com/tin-tuc/fic/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

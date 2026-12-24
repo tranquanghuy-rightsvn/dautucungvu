@@ -10215,6 +10215,25 @@ window.APP_DATA = {
       "cover_alt": "Dịch vụ Phân phối Tổng hợp Dầu khí (PSD) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu",
       "seo_title": "Dịch vụ Phân phối Tổng hợp Dầu khí (PSD) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-24T02:47:40Z"
+    },
+    {
+      "id": 44,
+      "slug": "vat-lieu-xay-dung-so-1-fic-tam-ung-co-tuc-nam-2026-300-dong-moi-co-phieu",
+      "date": "2026-12-24 09:47",
+      "tags": [
+        "FIC",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Vật liệu Xây dựng số 1 (FIC) tạm ứng cổ tức năm 2026, 300 đồng mỗi cổ phiếu",
+      "excerpt": "Tổng Công ty Vật liệu Xây dựng số 1 – CTCP (UPCoM: FIC) tạm ứng cổ tức năm 2026 bằng tiền, tỷ lệ 3%",
+      "cover": "images/news/vat-lieu-xay-dung-so-1-fic-tam-ung-co-tuc-nam-2026-300-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Vật liệu Xây dựng số 1 (FIC) tạm ứng cổ tức năm 2026, 300 đồng mỗi cổ phiếu",
+      "seo_title": "Vật liệu Xây dựng số 1 (FIC) tạm ứng cổ tức năm 2026, 300 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-24T02:50:10Z"
     }
   ],
   "brokers": [
