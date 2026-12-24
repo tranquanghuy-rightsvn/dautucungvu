@@ -10234,6 +10234,25 @@ window.APP_DATA = {
       "cover_alt": "Vật liệu Xây dựng số 1 (FIC) tạm ứng cổ tức năm 2026, 300 đồng mỗi cổ phiếu",
       "seo_title": "Vật liệu Xây dựng số 1 (FIC) tạm ứng cổ tức năm 2026, 300 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-24T02:50:10Z"
+    },
+    {
+      "id": 45,
+      "slug": "cao-su-tan-bien-rtb-chot-quyen-nhan-co-phieu-thuong-ty-le-100-34-1748",
+      "date": "2026-12-24 09:50",
+      "tags": [
+        "RTB",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Cao su Tân Biên (RTB) chốt quyền nhận cổ phiếu thưởng tỷ lệ 100:34,1748",
+      "excerpt": "CTCP Cao su Tân Biên (UPCoM: RTB) chốt ngày đăng ký cuối cùng 06/01/2027 để nhận cổ phiếu phát hành khi tăng vốn từ nguồn vốn chủ sở hữu",
+      "cover": "images/news/cao-su-tan-bien-rtb-chot-quyen-nhan-co-phieu-thuong-ty-le-100-34-1748/cover.jpg",
+      "cover_alt": "Cao su Tân Biên (RTB) chốt quyền nhận cổ phiếu thưởng tỷ lệ 100:34,1748",
+      "seo_title": "Cao su Tân Biên (RTB) chốt quyền nhận cổ phiếu thưởng tỷ lệ 100:34,1748 | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-24T02:54:08Z"
     }
   ],
   "brokers": [

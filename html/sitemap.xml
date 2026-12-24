@@ -313,6 +313,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dautucungvu.com/bai-viet/cao-su-tan-bien-rtb-chot-quyen-nhan-co-phieu-thuong-ty-le-100-34-1748/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dautucungvu.com/khoa-hoc/nhap-mon-chung-khoan/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -584,6 +590,12 @@
   </url>
   <url>
     <loc>https://dautucungvu.com/tin-tuc/cfm/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dautucungvu.com/tin-tuc/rtb/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
