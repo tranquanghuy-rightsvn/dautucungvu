@@ -10100,6 +10100,24 @@ window.APP_DATA = {
       "cover_alt": "SHB chi trả cổ tức năm 2025, 600 đồng mỗi cổ phiếu",
       "seo_title": "SHB chi trả cổ tức năm 2025, 600 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-24T02:23:58Z"
+    },
+    {
+      "id": 38,
+      "slug": "gee-tam-ung-co-tuc-nam-2026-dot-3-500-dong-moi-co-phieu",
+      "date": "2026-12-24 09:25",
+      "tags": [
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "GEE tạm ứng cổ tức năm 2026 (đợt 3), 500 đồng mỗi cổ phiếu",
+      "excerpt": "Công ty cổ phần Gelex Electric (HOSE: GEE) tạm ứng cổ tức năm 2026 đợt 3 bằng tiền, tỷ lệ 5%",
+      "cover": "images/news/gee-tam-ung-co-tuc-nam-2026-dot-3-500-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "GEE tạm ứng cổ tức năm 2026 (đợt 3), 500 đồng mỗi cổ phiếu",
+      "seo_title": "GEE tạm ứng cổ tức năm 2026 (đợt 3), 500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-24T02:28:54Z"
     }
   ],
   "brokers": [
