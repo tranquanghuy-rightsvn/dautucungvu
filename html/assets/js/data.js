@@ -10088,6 +10088,7 @@ window.APP_DATA = {
       "slug": "shb-chi-tra-co-tuc-nam-2025-600-dong-moi-co-phieu",
       "date": "2026-12-24 09:08",
       "tags": [
+        "SHB",
         "thi-truong",
         "doanh-nghiep",
         "co-tuc"
@@ -10099,7 +10100,7 @@ window.APP_DATA = {
       "cover": "images/news/shb-chi-tra-co-tuc-nam-2025-600-dong-moi-co-phieu/cover.jpg",
       "cover_alt": "SHB chi trả cổ tức năm 2025, 600 đồng mỗi cổ phiếu",
       "seo_title": "SHB chi trả cổ tức năm 2025, 600 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
-      "updated_at": "2026-12-24T02:23:58Z"
+      "updated_at": "2026-12-24T02:33:57Z"
     },
     {
       "id": 38,
