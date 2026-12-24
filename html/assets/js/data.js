@@ -10082,6 +10082,24 @@ window.APP_DATA = {
       "cover_alt": "Phát triển Đô thị và Khu công nghiệp Cao su Việt Nam (VRG) thưởng cổ phiếu tỷ lệ 100:23,4907",
       "seo_title": "Phát triển Đô thị và Khu công nghiệp Cao su Việt Nam (VRG) thưởng cổ phiếu tỷ lệ 100:23,4907 | Đầu tư cùng Vũ",
       "updated_at": "2026-12-17T02:53:20Z"
+    },
+    {
+      "id": 37,
+      "slug": "shb-chi-tra-co-tuc-nam-2025-600-dong-moi-co-phieu",
+      "date": "2026-12-24 09:08",
+      "tags": [
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "SHB chi trả cổ tức năm 2025, 600 đồng mỗi cổ phiếu",
+      "excerpt": "Ngân hàng TMCP Sài Gòn – Hà Nội (HOSE: SHB) chi trả cổ tức năm 2025 bằng tiền, tỷ lệ 6%",
+      "cover": "images/news/shb-chi-tra-co-tuc-nam-2025-600-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "SHB chi trả cổ tức năm 2025, 600 đồng mỗi cổ phiếu",
+      "seo_title": "SHB chi trả cổ tức năm 2025, 600 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-24T02:23:58Z"
     }
   ],
   "brokers": [
