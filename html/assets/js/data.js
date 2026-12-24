@@ -10196,6 +10196,25 @@ window.APP_DATA = {
       "cover_alt": "Cửu Long An Giang (ACL) tạm ứng cổ tức năm 2026, 500 đồng mỗi cổ phiếu",
       "seo_title": "Cửu Long An Giang (ACL) tạm ứng cổ tức năm 2026, 500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-24T02:45:21Z"
+    },
+    {
+      "id": 43,
+      "slug": "dich-vu-phan-phoi-tong-hop-dau-khi-psd-tam-ung-co-tuc-nam-2026-1-000-dong-moi-co-phieu",
+      "date": "2026-12-24 09:45",
+      "tags": [
+        "PSD",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Dịch vụ Phân phối Tổng hợp Dầu khí (PSD) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu",
+      "excerpt": "CTCP Dịch vụ Phân phối Tổng hợp Dầu khí (HNX: PSD) tạm ứng cổ tức năm 2026 bằng tiền, tỷ lệ 10%",
+      "cover": "images/news/dich-vu-phan-phoi-tong-hop-dau-khi-psd-tam-ung-co-tuc-nam-2026-1-000-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Dịch vụ Phân phối Tổng hợp Dầu khí (PSD) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu",
+      "seo_title": "Dịch vụ Phân phối Tổng hợp Dầu khí (PSD) tạm ứng cổ tức năm 2026, 1.000 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-24T02:47:40Z"
     }
   ],
   "brokers": [
