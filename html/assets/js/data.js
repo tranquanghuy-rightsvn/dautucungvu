@@ -10106,6 +10106,7 @@ window.APP_DATA = {
       "slug": "gee-tam-ung-co-tuc-nam-2026-dot-3-500-dong-moi-co-phieu",
       "date": "2026-12-24 09:25",
       "tags": [
+        "GEE",
         "thi-truong",
         "doanh-nghiep",
         "co-tuc"
@@ -10117,7 +10118,7 @@ window.APP_DATA = {
       "cover": "images/news/gee-tam-ung-co-tuc-nam-2026-dot-3-500-dong-moi-co-phieu/cover.jpg",
       "cover_alt": "GEE tạm ứng cổ tức năm 2026 (đợt 3), 500 đồng mỗi cổ phiếu",
       "seo_title": "GEE tạm ứng cổ tức năm 2026 (đợt 3), 500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
-      "updated_at": "2026-12-24T02:28:54Z"
+      "updated_at": "2026-12-24T02:33:33Z"
     },
     {
       "id": 39,
