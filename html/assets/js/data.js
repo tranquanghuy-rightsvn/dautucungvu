@@ -10253,6 +10253,25 @@ window.APP_DATA = {
       "cover_alt": "Cao su Tân Biên (RTB) chốt quyền nhận cổ phiếu thưởng tỷ lệ 100:34,1748",
       "seo_title": "Cao su Tân Biên (RTB) chốt quyền nhận cổ phiếu thưởng tỷ lệ 100:34,1748 | Đầu tư cùng Vũ",
       "updated_at": "2026-12-24T02:54:08Z"
+    },
+    {
+      "id": 46,
+      "slug": "cong-nghiep-mo-viet-bac-mvb-chi-tra-them-co-tuc-tien-mat-340-09-dong-moi-co-phieu",
+      "date": "2026-12-24 09:54",
+      "tags": [
+        "MVB",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Công nghiệp mỏ Việt Bắc (MVB) chi trả thêm cổ tức tiền mặt 340,09 đồng mỗi cổ phiếu",
+      "excerpt": "Tổng Công ty Công nghiệp mỏ Việt Bắc TKV (HNX: MVB) chi trả cổ tức bằng tiền từ lợi nhuận sau thuế chưa phân phối",
+      "cover": "images/news/cong-nghiep-mo-viet-bac-mvb-chi-tra-them-co-tuc-tien-mat-340-09-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Công nghiệp mỏ Việt Bắc (MVB) chi trả thêm cổ tức tiền mặt 340,09 đồng mỗi cổ phiếu",
+      "seo_title": "Công nghiệp mỏ Việt Bắc (MVB) chi trả thêm cổ tức tiền mặt 340,09 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-24T02:56:54Z"
     }
   ],
   "brokers": [
