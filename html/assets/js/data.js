@@ -10177,6 +10177,25 @@ window.APP_DATA = {
       "cover_alt": "Phong Phú (PPH) tạm ứng cổ tức đợt 1/2026, 1.500 đồng mỗi cổ phiếu",
       "seo_title": "Phong Phú (PPH) tạm ứng cổ tức đợt 1/2026, 1.500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-24T02:39:37Z"
+    },
+    {
+      "id": 42,
+      "slug": "cuu-long-an-giang-acl-tam-ung-co-tuc-nam-2026-500-dong-moi-co-phieu",
+      "date": "2026-12-24 09:43",
+      "tags": [
+        "ACL",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Cửu Long An Giang (ACL) tạm ứng cổ tức năm 2026, 500 đồng mỗi cổ phiếu",
+      "excerpt": "CTCP Xuất nhập khẩu Thủy sản Cửu Long An Giang (HOSE: ACL) tạm ứng cổ tức năm 2026 bằng tiền, tỷ lệ 5%",
+      "cover": "images/news/cuu-long-an-giang-acl-tam-ung-co-tuc-nam-2026-500-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Cửu Long An Giang (ACL) tạm ứng cổ tức năm 2026, 500 đồng mỗi cổ phiếu",
+      "seo_title": "Cửu Long An Giang (ACL) tạm ứng cổ tức năm 2026, 500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-24T02:45:21Z"
     }
   ],
   "brokers": [
