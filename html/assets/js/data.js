@@ -10158,6 +10158,25 @@ window.APP_DATA = {
       "cover_alt": "Becamex (BCM) chia cổ tức năm 2025 bằng cổ phiếu, tỷ lệ 100:14",
       "seo_title": "Becamex (BCM) chia cổ tức năm 2025 bằng cổ phiếu, tỷ lệ 100:14 | Đầu tư cùng Vũ",
       "updated_at": "2026-12-24T02:37:07Z"
+    },
+    {
+      "id": 41,
+      "slug": "phong-phu-pph-tam-ung-co-tuc-dot-1-2026-1-500-dong-moi-co-phieu",
+      "date": "2026-12-24 09:37",
+      "tags": [
+        "PPH",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Phong Phú (PPH) tạm ứng cổ tức đợt 1/2026, 1.500 đồng mỗi cổ phiếu",
+      "excerpt": "Tổng công ty cổ phần Phong Phú (UPCoM: PPH) tạm ứng cổ tức đợt 1 năm 2026 bằng tiền, tỷ lệ 15%",
+      "cover": "images/news/phong-phu-pph-tam-ung-co-tuc-dot-1-2026-1-500-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Phong Phú (PPH) tạm ứng cổ tức đợt 1/2026, 1.500 đồng mỗi cổ phiếu",
+      "seo_title": "Phong Phú (PPH) tạm ứng cổ tức đợt 1/2026, 1.500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-24T02:39:37Z"
     }
   ],
   "brokers": [
