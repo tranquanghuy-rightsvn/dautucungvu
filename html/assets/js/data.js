@@ -10272,6 +10272,25 @@ window.APP_DATA = {
       "cover_alt": "Công nghiệp mỏ Việt Bắc (MVB) chi trả thêm cổ tức tiền mặt 340,09 đồng mỗi cổ phiếu",
       "seo_title": "Công nghiệp mỏ Việt Bắc (MVB) chi trả thêm cổ tức tiền mặt 340,09 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-24T02:56:54Z"
+    },
+    {
+      "id": 47,
+      "slug": "container-viet-nam-vsc-chia-co-tuc-5-bang-co-phieu-va-chao-ban-them-187-trieu-co-phieu",
+      "date": "2026-12-24 09:57",
+      "tags": [
+        "VSC",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Container Việt Nam (VSC) chia cổ tức 5% bằng cổ phiếu và chào bán thêm 187 triệu cổ phiếu",
+      "excerpt": "CTCP Container Việt Nam (HOSE: VSC) chốt ngày đăng ký cuối cùng 06/01/2027 để thực hiện hai quyền",
+      "cover": "images/news/container-viet-nam-vsc-chia-co-tuc-5-bang-co-phieu-va-chao-ban-them-187-trieu-co-phieu/cover.jpg",
+      "cover_alt": "Container Việt Nam (VSC) chia cổ tức 5% bằng cổ phiếu và chào bán thêm 187 triệu cổ phiếu",
+      "seo_title": "Container Việt Nam (VSC) chia cổ tức 5% bằng cổ phiếu và chào bán thêm 187 triệu cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-24T03:00:27Z"
     }
   ],
   "brokers": [
