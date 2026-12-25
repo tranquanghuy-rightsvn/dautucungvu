@@ -10310,6 +10310,25 @@ window.APP_DATA = {
       "cover_alt": "Bệnh viện Tim Tâm Đức (TTD) tạm ứng cổ tức đợt 2/2026, 500 đồng mỗi cổ phiếu",
       "seo_title": "Bệnh viện Tim Tâm Đức (TTD) tạm ứng cổ tức đợt 2/2026, 500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-25T02:06:47Z"
+    },
+    {
+      "id": 49,
+      "slug": "cau-duong-cdg-tra-tam-ung-co-tuc-dot-1-2026-600-dong-moi-co-phieu",
+      "date": "2026-12-25 09:06",
+      "tags": [
+        "CDG",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Cầu Đuống (CDG) trả tạm ứng cổ tức đợt 1/2026, 600 đồng mỗi cổ phiếu",
+      "excerpt": "CTCP Cầu Đuống (UPCoM: CDG) trả tạm ứng cổ tức đợt 1 năm 2026 bằng tiền, tỷ lệ 6%, mỗi cổ phiếu nhận 600 đồng, ngày đăng ký cuối cùng",
+      "cover": "images/news/cau-duong-cdg-tra-tam-ung-co-tuc-dot-1-2026-600-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Cầu Đuống (CDG) trả tạm ứng cổ tức đợt 1/2026, 600 đồng mỗi cổ phiếu",
+      "seo_title": "Cầu Đuống (CDG) trả tạm ứng cổ tức đợt 1/2026, 600 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-25T02:11:27Z"
     }
   ],
   "brokers": [
