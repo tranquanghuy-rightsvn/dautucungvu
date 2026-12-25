@@ -10291,6 +10291,25 @@ window.APP_DATA = {
       "cover_alt": "Container Việt Nam (VSC) chia cổ tức 5% bằng cổ phiếu và chào bán thêm 187 triệu cổ phiếu",
       "seo_title": "Container Việt Nam (VSC) chia cổ tức 5% bằng cổ phiếu và chào bán thêm 187 triệu cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-24T03:00:27Z"
+    },
+    {
+      "id": 48,
+      "slug": "benh-vien-tim-tam-duc-ttd-tam-ung-co-tuc-dot-2-2026-500-dong-moi-co-phieu",
+      "date": "2026-12-25 09:01",
+      "tags": [
+        "TTD",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Bệnh viện Tim Tâm Đức (TTD) tạm ứng cổ tức đợt 2/2026, 500 đồng mỗi cổ phiếu",
+      "excerpt": "CTCP Bệnh viện Tim Tâm Đức (UPCoM: TTD) tạm ứng cổ tức đợt 2 năm 2026 bằng tiền mặt, tỷ lệ 5%",
+      "cover": "images/news/benh-vien-tim-tam-duc-ttd-tam-ung-co-tuc-dot-2-2026-500-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Bệnh viện Tim Tâm Đức (TTD) tạm ứng cổ tức đợt 2/2026, 500 đồng mỗi cổ phiếu",
+      "seo_title": "Bệnh viện Tim Tâm Đức (TTD) tạm ứng cổ tức đợt 2/2026, 500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-25T02:06:47Z"
     }
   ],
   "brokers": [
