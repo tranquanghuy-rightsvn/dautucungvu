@@ -803,5 +803,22 @@
     "excerpt": "CTCP Bệnh viện Tim Tâm Đức (UPCoM: TTD) tạm ứng cổ tức đợt 2 năm 2026 bằng tiền mặt, tỷ lệ 5%",
     "cover": "images/news/benh-vien-tim-tam-duc-ttd-tam-ung-co-tuc-dot-2-2026-500-dong-moi-co-phieu/cover.jpg",
     "updated_at": "2026-12-25T02:06:47Z"
+  },
+  {
+    "id": 49,
+    "slug": "cau-duong-cdg-tra-tam-ung-co-tuc-dot-1-2026-600-dong-moi-co-phieu",
+    "date": "2026-12-25 09:06",
+    "tags": [
+      "CDG",
+      "thi-truong",
+      "doanh-nghiep",
+      "co-tuc"
+    ],
+    "access": "public",
+    "art": "chart",
+    "title": "Cầu Đuống (CDG) trả tạm ứng cổ tức đợt 1/2026, 600 đồng mỗi cổ phiếu",
+    "excerpt": "CTCP Cầu Đuống (UPCoM: CDG) trả tạm ứng cổ tức đợt 1 năm 2026 bằng tiền, tỷ lệ 6%, mỗi cổ phiếu nhận 600 đồng, ngày đăng ký cuối cùng",
+    "cover": "images/news/cau-duong-cdg-tra-tam-ung-co-tuc-dot-1-2026-600-dong-moi-co-phieu/cover.jpg",
+    "updated_at": "2026-12-25T02:11:27Z"
   }
 ]
