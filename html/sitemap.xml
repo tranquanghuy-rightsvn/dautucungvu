@@ -349,6 +349,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dautucungvu.com/bai-viet/khai-thac-che-bien-khoang-san-hai-duong-khd-tam-ung-co-tuc-dot-2-2026-1-500-dong-moi-co-phieu/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dautucungvu.com/khoa-hoc/nhap-mon-chung-khoan/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -656,6 +662,12 @@
   </url>
   <url>
     <loc>https://dautucungvu.com/tin-tuc/bmc/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dautucungvu.com/tin-tuc/khd/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

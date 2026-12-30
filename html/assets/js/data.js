@@ -10347,6 +10347,25 @@ window.APP_DATA = {
       "cover_alt": "TNG tạm ứng cổ tức đợt 3/2026, 500 đồng mỗi cổ phiếu",
       "seo_title": "TNG tạm ứng cổ tức đợt 3/2026, 500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-30T10:14:21Z"
+    },
+    {
+      "id": 51,
+      "slug": "khai-thac-che-bien-khoang-san-hai-duong-khd-tam-ung-co-tuc-dot-2-2026-1-500-dong-moi-co-phieu",
+      "date": "2026-12-30 17:14",
+      "tags": [
+        "KHD",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Khai thác Chế biến Khoáng sản Hải Dương (KHD) tạm ứng cổ tức đợt 2/2026, 1.500 đồng mỗi cổ phiếu",
+      "excerpt": "CTCP Khai thác, Chế biến Khoáng sản Hải Dương (UPCoM: KHD) chi tạm ứng cổ tức đợt 2 năm 2026 bằng tiền, tỷ lệ 15%",
+      "cover": "images/news/khai-thac-che-bien-khoang-san-hai-duong-khd-tam-ung-co-tuc-dot-2-2026-1-500-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Khai thác Chế biến Khoáng sản Hải Dương (KHD) tạm ứng cổ tức đợt 2/2026, 1.500 đồng mỗi cổ phiếu",
+      "seo_title": "Khai thác Chế biến Khoáng sản Hải Dương (KHD) tạm ứng cổ tức đợt 2/2026, 1.500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-30T10:17:43Z"
     }
   ],
   "brokers": [
