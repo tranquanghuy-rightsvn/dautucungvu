@@ -10366,6 +10366,25 @@ window.APP_DATA = {
       "cover_alt": "Khai thác Chế biến Khoáng sản Hải Dương (KHD) tạm ứng cổ tức đợt 2/2026, 1.500 đồng mỗi cổ phiếu",
       "seo_title": "Khai thác Chế biến Khoáng sản Hải Dương (KHD) tạm ứng cổ tức đợt 2/2026, 1.500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-30T10:17:43Z"
+    },
+    {
+      "id": 52,
+      "slug": "hanel-xop-nhua-hnp-tam-ung-co-tuc-nam-2026-700-dong-moi-co-phieu",
+      "date": "2026-12-30 17:17",
+      "tags": [
+        "HNP",
+        "thi-truong",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "Hanel Xốp nhựa (HNP) tạm ứng cổ tức năm 2026, 700 đồng mỗi cổ phiếu",
+      "excerpt": "CTCP Hanel Xốp nhựa (UPCoM: HNP) tạm ứng cổ tức năm 2026 bằng tiền, tỷ lệ 7%",
+      "cover": "images/news/hanel-xop-nhua-hnp-tam-ung-co-tuc-nam-2026-700-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "Hanel Xốp nhựa (HNP) tạm ứng cổ tức năm 2026, 700 đồng mỗi cổ phiếu",
+      "seo_title": "Hanel Xốp nhựa (HNP) tạm ứng cổ tức năm 2026, 700 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-30T10:20:22Z"
     }
   ],
   "brokers": [
