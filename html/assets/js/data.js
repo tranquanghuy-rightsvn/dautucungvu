@@ -10329,6 +10329,24 @@ window.APP_DATA = {
       "cover_alt": "Cầu Đuống (CDG) trả tạm ứng cổ tức đợt 1/2026, 600 đồng mỗi cổ phiếu",
       "seo_title": "Cầu Đuống (CDG) trả tạm ứng cổ tức đợt 1/2026, 600 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
       "updated_at": "2026-12-25T02:11:27Z"
+    },
+    {
+      "id": 50,
+      "slug": "tng-tam-ung-co-tuc-dot-3-2026-500-dong-moi-co-phieu",
+      "date": "2026-12-30 17:09",
+      "tags": [
+        "TNG",
+        "doanh-nghiep",
+        "co-tuc"
+      ],
+      "access": "public",
+      "art": "chart",
+      "title": "TNG tạm ứng cổ tức đợt 3/2026, 500 đồng mỗi cổ phiếu",
+      "excerpt": "CTCP Đầu tư và Thương mại TNG (HOSE: TNG) tạm ứng cổ tức đợt 3 năm 2026 bằng tiền",
+      "cover": "images/news/tng-tam-ung-co-tuc-dot-3-2026-500-dong-moi-co-phieu/cover.jpg",
+      "cover_alt": "TNG tạm ứng cổ tức đợt 3/2026, 500 đồng mỗi cổ phiếu",
+      "seo_title": "TNG tạm ứng cổ tức đợt 3/2026, 500 đồng mỗi cổ phiếu | Đầu tư cùng Vũ",
+      "updated_at": "2026-12-30T10:14:21Z"
     }
   ],
   "brokers": [
